@@ -6,6 +6,7 @@ In order. Don't skip ahead to the shiny parts.
 
 - Run the setup (`SETUP.md`). Fill `CLAUDE.md` and `HARD-RULES.md` in your own words.
 - Open every session in this folder from now on.
+- Run the [free AI visibility scan](https://leedly.com/ai-visibility-scan/) on your site and save the score in `CLAUDE.md`. Now your system has a real starting number.
 
 ## Day 2: one real job
 

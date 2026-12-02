@@ -15,6 +15,8 @@ Read https://github.com/LeedlyAi/ai-os-starter/blob/main/SETUP.md and follow it 
 
 Your Claude interviews you about your business, team and rules, then builds the folder, the briefing files, the session loop and your first skill. Most of the setup is you answering its questions.
 
+**Step zero:** see where you stand before you build. The [free AI visibility scan](https://leedly.com/ai-visibility-scan/) checks whether ChatGPT names your business and whether AI agents can read your site. It gives your new system its first real number to work on.
+
 ## What you get
 
 | Piece | What it does |
@@ -64,9 +66,16 @@ The template ships with the rules that saved us:
 
 Change them if you like. We'd keep them.
 
+## What it looks like wired to data
+
+This kit is the operating system. Our own agents also run on LIA, Leedly's data layer: competitor ads, rankings, Google Maps and AI answers, refreshed every week, and read by our posting, ads and competitor skills before they act. It isn't in this repo. Two demos with a fictional business show what it looks like:
+
+- [A heating and air company](https://hvac.leedly.com/) (local service)
+- [A multi-office logistics firm](https://logistics.leedly.com/) (mid-market)
+
 ## Want it installed for you?
 
-We set this up inside businesses: the repo, the memory, the skills for your own weekly work, and training for your team. [Book a call](https://leedly.com/how-to-ai/#install).
+We set this up inside businesses: the repo, the memory, LIA, the skills for your own weekly work, and training for your team. Start with the [free scan](https://leedly.com/ai-visibility-scan/), then [book a call](https://leedly.com/how-to-ai/#install).
 
 ## About
 
