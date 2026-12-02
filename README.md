@@ -1,6 +1,6 @@
 # AI OS Starter
 
-How we run Leedly, a Tampa marketing agency, on Claude Code: two people, a set of AI agents, and one shared operating system. This repo is the starter version. Point your own Claude at it and it sets up the same system for your business.
+How we run Leedly, a Tampa marketing agency, on Claude Code: a small team, a set of AI agents, and one shared operating system. This repo is the starter version. Point your own Claude at it and it sets up the same system for your business.
 
 > **The stack is the computer. Skills are the operating system.**
 > Webprofits Academy, *Claude Code for Marketers*
@@ -13,7 +13,7 @@ Install [Claude Code](https://claude.com/claude-code), open it in an empty folde
 Read https://github.com/LeedlyAi/ai-os-starter/blob/main/SETUP.md and follow it to set up my AI operating system in this folder. Interview me first. Don't connect any account or install anything without asking me.
 ```
 
-Your Claude interviews you about your business, team and rules, then builds the folder, the briefing files, the session loop and your first skill. Plan on about an hour, most of it answering questions.
+Your Claude interviews you about your business, team and rules, then builds the folder, the briefing files, the session loop and your first skill. Most of the setup is you answering its questions.
 
 ## What you get
 
