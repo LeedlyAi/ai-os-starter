@@ -1,0 +1,75 @@
+# AI OS Starter
+
+How we run Leedly, a Tampa marketing agency, on Claude Code: two people, a set of AI agents, and one shared operating system. This repo is the starter version. Point your own Claude at it and it sets up the same system for your business.
+
+> **The stack is the computer. Skills are the operating system.**
+> Webprofits Academy, *Claude Code for Marketers*
+
+## Start here (one paste)
+
+Install [Claude Code](https://claude.com/claude-code), open it in an empty folder, and paste this:
+
+```text
+Read https://github.com/LeedlyAi/ai-os-starter/blob/main/SETUP.md and follow it to set up my AI operating system in this folder. Interview me first. Don't connect any account or install anything without asking me.
+```
+
+Your Claude interviews you about your business, team and rules, then builds the folder, the briefing files, the session loop and your first skill. Plan on about an hour, most of it answering questions.
+
+## What you get
+
+| Piece | What it does |
+|---|---|
+| `CLAUDE.md` | The briefing Claude reads every session: who you are, how you work, the rules that never bend |
+| `AGENTS.md` | How every agent (yours, your team's, any runtime) starts, logs and hands off work |
+| `HARD-RULES.md` | The short list of things no agent may do without a human, starting with sending email |
+| Startup and wrapup | Every session opens with a brief of what's still open and closes by saving what it learned. Hooks run both on their own |
+| Run log | Every real piece of work logs a start and a finish, so the next session (or teammate) can pick it up |
+| Shared memory | One place every person and agent reads and writes durable lessons. We use a Notion database |
+| `number-check` skill | Lists every number in a deliverable and traces it to a source before anyone outside sees it |
+| `make-a-skill` skill | Turns a job you just did well into a repeatable skill |
+| `clients/` and `sops/` | One folder per client or project, and the written procedures your team already runs |
+
+## How a team shares it
+
+This is the part people ask about most. Each tool has one job:
+
+| Job | Where it lives | Why there |
+|---|---|---|
+| Procedures, skills, briefing files, run log | A private git repo (we use GitHub) | Everyone pulls the same version. Every change has an author and can be undone |
+| Tasks for people | Your task board (we use Notion) | Where humans already look |
+| Shared memory | One database every agent reads (we use Notion) | One answer to "did we already decide this?" |
+| Files and media | A shared drive | Big files don't belong in git |
+| Talk | Team chat (we use Slack) | Humans talk there; agents draft, humans send |
+
+Pull before you start. Push when you finish. The startup and wrapup skills do both.
+
+Details: [docs/team.md](docs/team.md).
+
+## Read more
+
+- [docs/how-we-work.md](docs/how-we-work.md): the stack, the daily loop, the run order
+- [docs/team.md](docs/team.md): two humans plus agents on one repo
+- [docs/shared-memory.md](docs/shared-memory.md): setting up the memory database
+- [docs/first-week.md](docs/first-week.md): what to build in week one, in order
+- The full story: [leedly.com/how-to-ai](https://leedly.com/how-to-ai/)
+
+## Guardrails we kept in
+
+The template ships with the rules that saved us:
+
+- **A human sees every email** before it goes out. Agents draft; people say "send".
+- **No secrets in the repo.** Deny rules block Claude from reading `.env`, key and credential files.
+- **No number without a source** in anything a client sees.
+- **Done means verified live**, never "the tool said success".
+
+Change them if you like. We'd keep them.
+
+## Want it installed for you?
+
+We set this up inside businesses: the repo, the memory, the skills for your own weekly work, and training for your team. [Book a call](https://leedly.com/how-to-ai/#install).
+
+## About
+
+Built by [Clayton Turner](https://www.linkedin.com/in/rclaytonturner) and the team at [Leedly](https://leedly.com). The structure owes a lot to Webprofits Academy's *Claude Code for Marketers*. Claude and Claude Code are products of Anthropic. Leedly isn't affiliated with Webprofits or Anthropic.
+
+MIT licensed. Take what helps.

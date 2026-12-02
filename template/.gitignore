@@ -1,0 +1,14 @@
+# secrets never go in git
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*credentials*
+*secret*
+
+# local state
+.claude/state/
+.claude/settings.local.json
+.DS_Store
+__pycache__/
