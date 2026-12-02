@@ -15,7 +15,7 @@ Read https://github.com/LeedlyAi/ai-os-starter/blob/main/SETUP.md and follow it 
 
 Your Claude interviews you about your business, team and rules, then builds the folder, the briefing files, the session loop and your first skill. Most of the setup is you answering its questions.
 
-**Step zero:** see where you stand before you build. The [free AI visibility scan](https://leedly.com/ai-visibility-scan/) checks whether ChatGPT names your business and whether AI agents can read your site. It gives your new system its first real number to work on.
+**Step zero:** see where you stand before you build. The [free AI visibility scan](https://leedly.com/ai-visibility-scan/?src=how-to-ai&utm_source=ai-os-starter&utm_medium=referral&utm_campaign=how-to-ai) checks whether ChatGPT names your business and whether AI agents can read your site. It gives your new system its first real number to work on.
 
 ## What you get
 
@@ -56,7 +56,7 @@ Details: [docs/team.md](docs/team.md). How Claude connects to Slack, Granola, Gm
 - [docs/apps.md](docs/apps.md): every app, its one job, how Claude uses it, and the rule that keeps it safe
 - [docs/shared-memory.md](docs/shared-memory.md): setting up the memory database
 - [docs/first-week.md](docs/first-week.md): what to build in week one, in order
-- The full story: [leedly.com/how-to-ai](https://leedly.com/how-to-ai/)
+- The full story: [leedly.com/how-to-ai](https://leedly.com/how-to-ai/?utm_source=ai-os-starter&utm_medium=referral&utm_campaign=how-to-ai)
 
 ## Guardrails we kept in
 
@@ -78,7 +78,7 @@ This kit is the operating system. Our own agents also run on LIA, Leedly's data 
 
 ## Want it installed for you?
 
-We set this up inside businesses: the repo, the memory, LIA, the skills for your own weekly work, and training for your team. Start with the [free scan](https://leedly.com/ai-visibility-scan/), then [book a call](https://leedly.com/how-to-ai/#install).
+We set this up inside businesses: the repo, the memory, LIA, the skills for your own weekly work, and training for your team. Start with the [free scan](https://leedly.com/ai-visibility-scan/?src=how-to-ai&utm_source=ai-os-starter&utm_medium=referral&utm_campaign=how-to-ai), then [book a call](https://leedly.com/how-to-ai/?utm_source=ai-os-starter&utm_medium=referral&utm_campaign=how-to-ai#install).
 
 ## About
 
