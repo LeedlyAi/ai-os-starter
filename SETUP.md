@@ -81,9 +81,9 @@ Write the choice into `CLAUDE.md` under "Where memory lives".
 
 ## Step 6: Connect their tools (only with a yes for each one)
 
-List the tools from the interview. For each, say what connecting it would let you do, and ask. Connect only the ones they approve, and only through their own sign-in. Record what's connected in `CLAUDE.md` under "Connected tools".
+Read `docs/apps.md` in this repository first: it maps each common app to its one job, how Claude uses it, and its rule. List the tools from the interview. For each, say what connecting it would let you do, and ask. Connect only the ones they approve, and only through their own sign-in. Record what's connected in `CLAUDE.md` under "Connected tools".
 
-Suggested order: task board, shared drive, calendar, then email in **draft-only** mode. Leave CRM and ad accounts for later.
+Suggested order: task board, shared drive, calendar, meeting recorder, then email in **draft-only** mode. For an app with no connector of its own, offer Composio. Add the send, reply and forward tools of any email or chat connector to the `deny` list in `.claude/settings.json`. Leave CRM and ad accounts for later.
 
 ## Step 7: The first skill
 

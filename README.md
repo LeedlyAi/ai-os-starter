@@ -42,15 +42,18 @@ This is the part people ask about most. Each tool has one job:
 | Shared memory | One database every agent reads (we use Notion) | One answer to "did we already decide this?" |
 | Files and media | A shared drive | Big files don't belong in git |
 | Talk | Team chat (we use Slack) | Humans talk there; agents draft, humans send |
+| Calls and meetings | A meeting recorder (we use Granola) | Every transcript becomes tasks with owners and recap drafts |
+| Apps without a connector | Composio | One sign-in for the rest of your stack |
 
 Pull before you start. Push when you finish. The startup and wrapup skills do both.
 
-Details: [docs/team.md](docs/team.md).
+Details: [docs/team.md](docs/team.md). How Claude connects to Slack, Granola, Gmail, Linear and the rest: [docs/apps.md](docs/apps.md).
 
 ## Read more
 
 - [docs/how-we-work.md](docs/how-we-work.md): the stack, the daily loop, the run order
-- [docs/team.md](docs/team.md): two humans plus agents on one repo
+- [docs/team.md](docs/team.md): a team plus agents on one repo
+- [docs/apps.md](docs/apps.md): every app, its one job, how Claude uses it, and the rule that keeps it safe
 - [docs/shared-memory.md](docs/shared-memory.md): setting up the memory database
 - [docs/first-week.md](docs/first-week.md): what to build in week one, in order
 - The full story: [leedly.com/how-to-ai](https://leedly.com/how-to-ai/)
