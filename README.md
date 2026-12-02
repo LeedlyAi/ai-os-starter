@@ -13,7 +13,7 @@ Install [Claude Code](https://claude.com/claude-code), open it in an empty folde
 Read https://github.com/LeedlyAi/ai-os-starter/blob/main/SETUP.md and follow it to set up my AI operating system in this folder. Interview me first. Don't connect any account or install anything without asking me.
 ```
 
-Your Claude interviews you about your business, team and rules, then builds the folder, the briefing files, the session loop and your first skill. Most of the setup is you answering its questions.
+Already have a second brain, a `CLAUDE.md` or notes about yourself and your business? With your OK, your Claude reads those first and only asks what's missing. Then it interviews you about the gaps and builds the folder, the briefing files, the session loop and your first skill.
 
 **Step zero:** see where you stand before you build. The [free AI visibility scan](https://leedly.com/ai-visibility-scan/?src=how-to-ai&utm_source=ai-os-starter&utm_medium=referral&utm_campaign=how-to-ai) checks whether ChatGPT names your business and whether AI agents can read your site. It gives your new system its first real number to work on.
 

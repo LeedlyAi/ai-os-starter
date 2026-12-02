@@ -10,11 +10,26 @@ Raw files: `https://raw.githubusercontent.com/LeedlyAi/ai-os-starter/main/<path>
 1. **The person is in charge.** Ask before you install software, connect an account, create a repository online, or change any setting outside this folder.
 2. **Never ask for passwords, API keys or tokens in chat.** When an account needs connecting, tell the person how to do it themselves (for example `/mcp` in Claude Code, or a connector in the Claude app).
 3. **Never send anything.** No email, no message, no post during setup.
-4. **Work only in the current folder** unless the person names another one.
+4. **Write only in the current folder** unless the person names another one. Reading their existing notes elsewhere is fine after they say yes (Step 0).
 5. **Keep their words.** Write the briefing files in the person's own language and phrasing. Don't pad them.
 6. **Plain writing.** Short sentences. No em dashes. No filler.
 
-## Step 1: Interview (ask in small batches, 3 or 4 questions at a time)
+## Step 0: Find what you already know (before asking anything)
+
+Many people arrive with context already written down: a second brain, a `CLAUDE.md`, saved memories, an "about me" page. Read it first, so the interview only asks what's still missing. Nobody wants to answer questions they already answered.
+
+1. **Ask once:** "Before I ask you anything, can I look for notes you've already written about yourself and your business? I'll only read, and I'll tell you what I found." Wait for a yes. If they say no, go to Step 1.
+2. **Look in this order,** and only in places that exist:
+   - This folder and its parent folders: any `CLAUDE.md`, `AGENTS.md`, `README.md`, `about*`, `bio*`, `profile*`, `brand*`, `context*`, `memory/` or `notes/`.
+   - Claude's own files on this computer: `~/.claude/CLAUDE.md` and the memory folders under `~/.claude/projects/`.
+   - Any connected tool that holds memory or notes. For Notion: the person's About page and Memories database, and pages named like "About me", "Company", "Operating manual" or "Second brain". For Google Drive or Docs: documents with the same kinds of names.
+   - A second brain they name (an Obsidian vault, an Apple Notes folder, a Google Doc): ask where it lives, then read it.
+3. **Read, don't copy wholesale.** Pull out only what the interview needs: who they are, the business, who buys, the team and who owns what, the tools, the rules, the voice, the mistakes not to repeat, and the work they repeat.
+4. **Never open** `.env` files, key or credential files, password exports, or anything that looks like a secret. Never move, edit or upload what you read.
+5. **Show what you found** as a short list grouped by the Step 1 headings, with the file or page each fact came from. Mark anything older than about six months "may be out of date".
+6. **Ask them to confirm or correct it.** Then go to Step 1 and ask only the questions this list left open. If Step 0 answered everything in a heading, skip that heading.
+
+## Step 1: Interview (ask only what Step 0 didn't answer, in small batches of 3 or 4)
 
 **The business**
 - What's the business called, what does it sell, and who buys it?
@@ -34,7 +49,7 @@ Raw files: `https://raw.githubusercontent.com/LeedlyAi/ai-os-starter/main/<path>
 **The first job**
 - What's one piece of work they repeat every week or month and already owe someone? (A report, an audit, a proposal, a post schedule.) This becomes the first skill.
 
-Summarize what you heard in a short list and ask them to correct it before you build.
+Summarize what you found and heard in one short list, noting where each fact came from ("your Notion About page", "you told me"), and ask them to correct it before you build.
 
 ## Step 2: Build the folder
 
@@ -44,7 +59,7 @@ Fetch the files under `template/` in this repository and copy them into the curr
 git clone https://github.com/LeedlyAi/ai-os-starter.git /tmp/ai-os-starter && cp -R /tmp/ai-os-starter/template/. .
 ```
 
-Then fill in every `{{PLACEHOLDER}}` from the interview:
+Then fill in every `{{PLACEHOLDER}}` from Step 0 and the interview. Where a fact came from an existing note, link to it in `CLAUDE.md` instead of copying long passages, so there's one source for each fact:
 
 - `CLAUDE.md`: who they are, how they work, voice rules, the never-again list.
 - `AGENTS.md`: the team and who owns what.
