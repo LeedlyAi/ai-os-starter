@@ -2,6 +2,8 @@
 
 How two or more people, each with their own AI agents, share one operating system without stepping on each other.
 
+Setting it up for the first time? Start with [team/](../team/README.md): the Notion databases, Supabase starter tables and the order to set them up in.
+
 ## One job per tool
 
 | Job | Home | Rule |

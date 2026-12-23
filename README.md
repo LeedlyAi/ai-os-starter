@@ -53,6 +53,7 @@ Details: [docs/team.md](docs/team.md). How Claude connects to Slack, Granola, Gm
 
 - [docs/how-we-work.md](docs/how-we-work.md): the stack, the daily loop, the run order
 - [docs/team.md](docs/team.md): a team plus agents on one repo
+- [team/](team/README.md): set up your team's source of truth (Notion, repo, Supabase) before you share a bot
 - [docs/apps.md](docs/apps.md): every app, its one job, how Claude uses it, and the rule that keeps it safe
 - [docs/shared-memory.md](docs/shared-memory.md): setting up the memory database
 - [docs/first-week.md](docs/first-week.md): what to build in week one, in order
