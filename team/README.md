@@ -28,3 +28,7 @@ These three choices let an agent bus drop in later with no migration:
 - The Tasks **Owner** field takes a person or an agent.
 - One status list everywhere: `queued`, `running`, `done`, `blocked`.
 - A **roster** of every agent: its job, its human owner, what it may touch. Notion page or the `agents` table in the SQL file.
+
+## Next: the agent bus
+
+When agents start handing work to each other, run [agent-bus.sql](agent-bus.sql) after the starter tables. It adds one job table with claiming, handoffs, a bulletin, shared lessons, a morning view, and an approval gate: anything that sends, publishes, spends or changes something live waits for a person's yes. It adds one status, `needs_approval`. Guide: [leedly.com/how-to-ai/agent-bus/](https://leedly.com/how-to-ai/agent-bus/?utm_source=ai-os-starter&utm_medium=referral&utm_campaign=agent-bus)
