@@ -18,6 +18,7 @@ In order. Don't skip ahead to the shiny parts.
 
 - Say "turn everything we just did into a skill" (the `make-a-skill` skill).
 - Run it again on a second case in a fresh session. Fix what breaks.
+- Before you build a skill from scratch, check the [free skills library](https://leedly.com/skills/?utm_source=ai-os-starter&utm_medium=referral&utm_campaign=skills). Install one that fits and adapt it to your business.
 
 ## Day 4: memory
 
@@ -31,6 +32,7 @@ In order. Don't skip ahead to the shiny parts.
 
 ## Week 2 and after
 
+- Set up the three accounts in [infrastructure.md](infrastructure.md): GitHub first, Cloudflare when something needs to go live, Supabase when an agent and a person need the same data.
 - Add a teammate: they clone the repo, open it in Claude Code, and follow `AGENTS.md`.
 - Every time a job repeats by hand, add it to `sops/SKILL-BACKLOG.md`. Build one skill a week.
 - Read Webprofits Academy's *Claude Code for Marketers* for the deeper version of the stack.

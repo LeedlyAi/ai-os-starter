@@ -31,6 +31,12 @@ Already have a second brain, a `CLAUDE.md` or notes about yourself and your busi
 | `make-a-skill` skill | Turns a job you just did well into a repeatable skill |
 | `clients/` and `sops/` | One folder per client or project, and the written procedures your team already runs |
 
+## Free skills to load into it
+
+Once the system is running, add skills instead of writing every one from scratch. We publish the ones we run every week for free: 21 skills in [LeedlyAi/leedly-skills-public](https://github.com/LeedlyAi/leedly-skills-public), browsable at [leedly.com/skills](https://leedly.com/skills/?utm_source=ai-os-starter&utm_medium=referral&utm_campaign=skills). They include a founder voice interview that writes your About page, SEO landing pages, podcast and webinar clips to shorts, PR, launch plans, Google review replies, red-team and first-principles decision tools, a number checker, and the team source of truth and agent bus setups.
+
+Two ways in, no terminal needed: paste one prompt with the skill's link into Claude, ChatGPT, Grok or Cursor, or upload the zip to Claude. Details in the library's [INSTALL.md](https://github.com/LeedlyAi/leedly-skills-public/blob/main/INSTALL.md).
+
 ## How a team shares it
 
 This is the part people ask about most. Each tool has one job:
@@ -44,6 +50,8 @@ This is the part people ask about most. Each tool has one job:
 | Talk | Team chat (we use Slack) | Humans talk there; agents draft, humans send |
 | Calls and meetings | A meeting recorder (we use Granola) | Every transcript becomes tasks with owners and recap drafts |
 | Apps without a connector | Composio | One sign-in for the rest of your stack |
+| Data agents and dashboards share | A database (we use Supabase) | Leads, agent tasks and results in one place, with logins per role |
+| Sites and client dashboards | Cloudflare (Pages, Access, DNS) | Every push goes live through a preview, private pages sit behind a login |
 
 Pull before you start. Push when you finish. The startup and wrapup skills do both.
 
@@ -53,6 +61,7 @@ Details: [docs/team.md](docs/team.md). How Claude connects to Slack, Granola, Gm
 
 - [docs/how-we-work.md](docs/how-we-work.md): the stack, the daily loop, the run order
 - [docs/team.md](docs/team.md): a team plus agents on one repo
+- [docs/infrastructure.md](docs/infrastructure.md): GitHub, Supabase and Cloudflare, step by step: where your code, data and live sites go
 - [team/](team/README.md): set up your team's source of truth (Notion, repo, Supabase) before you share a bot
 - [docs/apps.md](docs/apps.md): every app, its one job, how Claude uses it, and the rule that keeps it safe
 - [docs/shared-memory.md](docs/shared-memory.md): setting up the memory database

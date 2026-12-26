@@ -6,6 +6,8 @@ Point your AI at this folder and say: "Read team/README.md and walk me through i
 
 ## Order
 
+Account setup for GitHub, Supabase and Cloudflare, step by step: [docs/infrastructure.md](../docs/infrastructure.md).
+
 1. **Notion.** Create the two databases in [notion-databases.md](notion-databases.md) and a Team page listing who owns what. Invite the team.
 2. **Private GitHub repo.** Use [`template/`](../template) as the skeleton. One person sets it up, everyone clones it.
 3. **Supabase.** One project, team invited by role. Run [supabase-starter.sql](supabase-starter.sql) in the SQL editor. Keys go in Supabase Vault or a password manager, never in the repo or chat.
